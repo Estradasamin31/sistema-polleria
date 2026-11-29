@@ -112,7 +112,7 @@ export default function Account({ title = "Tu lugar en Brasa." }: { title?: stri
           <p className="mt-2 break-all text-sm text-[#756d62]">{session?.user.email}</p>
           <div className="mt-10 grid gap-5 sm:grid-cols-2">
             <article className="rounded-2xl border border-[#ded8ce] bg-white p-7">
-              <p className="eyebrow text-[#ad3326]">FASE 02</p>
+              <p className="eyebrow text-[#ad3326]">TU CUENTA</p>
               <h2 className="mt-3 text-xl font-semibold">Tu cuenta ya está lista</h2>
               <p className="mt-3 text-sm leading-6 text-[#756d62]">
                 El rol se lee de la base de datos y no se puede cambiar desde tu perfil. Los
@@ -123,11 +123,11 @@ export default function Account({ title = "Tu lugar en Brasa." }: { title?: stri
               </Link>
             </article>
             <article className="rounded-2xl border border-dashed border-[#cfc5b6] p-7">
-              <p className="eyebrow text-[#756d62]">LO QUE VIENE</p>
-              <h2 className="mt-3 text-xl font-semibold">Estamos encendiendo las brasas</h2>
+              <p className="eyebrow text-[#756d62]">YA DISPONIBLE</p>
+              <h2 className="mt-3 text-xl font-semibold">Pide tu delivery</h2>
               <p className="mt-3 text-sm leading-6 text-[#756d62]">
-                La carta, los pedidos, las reservas y los paneles operativos se implementarán en las
-                siguientes fases. Todavía no puedes hacer pedidos ni reservas.
+                Ya puedes ver la carta y hacer pedidos con delivery. Las reservas estarán disponibles
+                pronto.
               </p>
             </article>
           </div>
