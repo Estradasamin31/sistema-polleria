@@ -1,0 +1,5 @@
+{
+  "description": "Plataforma para una pollería peruana que permite consultar la carta y pedir delivery.",
+  "robots": { "index": false },
+  "accessibility": { "addBypassLinks": false }
+}
